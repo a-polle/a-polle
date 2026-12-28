@@ -12,5 +12,5 @@ Omarchy and Hyprland contributor.
 - [TriSonica logger for Raspberry Pi](https://github.com/a-polle/Trisonica_Datalogger_RasberryPi)
 
 **Omarchy and Hyprland**
-- Merged: [Omarchy #24141](https://github.com/omacom/omarchy/pull/24141), [Hyprland #17245](https://github.com/hyprwm/Hyprland/pull/17245)
+- Merged: Omarchy ([#24140](https://github.com/omacom/omarchy/pull/24140), [#24141](https://github.com/omacom/omarchy/pull/24141)), Aether ([#160](https://github.com/omacom/aether/pull/160), [#161](https://github.com/omacom/aether/pull/161), [#162](https://github.com/omacom/aether/pull/162)), Owe ([#87](https://github.com/omacom/owe/pull/87)), gpui-omarchy ([#24](https://github.com/thisisgm/gpui-omarchy/pull/24)), Hyprland ([#17245](https://github.com/hyprwm/Hyprland/pull/17245)) and hcom ([#223](https://github.com/aannoo/hcom/pull/223))
 - [Screen share](https://github.com/a-polle/omarchy-screen-share), [Omarchy Desktop](https://github.com/a-polle/omarchy-desktop) and [Mac mini reports](https://github.com/a-polle/omarchy-mac-mini)
